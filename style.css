@@ -48,6 +48,9 @@ summary:hover { color: #3f6959; }
 .answer { padding: 0 2rem 1.4rem 0; }
 .answer h3 { font-size: 1rem; margin-bottom: .4rem; }
 .answer p { color: #435851; }
+.case-study { background: #e6eee2; padding-block: clamp(3rem, 5vw, 5rem); }
+.case-study h2 { max-width: 22ch; }
+.case-study p:not(.eyebrow) { max-width: 65ch; margin-top: 1rem; font-size: 1.08rem; line-height: 1.6; }
 .contact-inner { padding-block: clamp(3rem,5vw,5rem); }
 .contact h2 { margin: 0; max-width: 20ch; }
 .planning-prompts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin: 2.25rem 0; }
