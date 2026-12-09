@@ -65,3 +65,15 @@ footer { gap: 1rem; padding-block: 1.5rem; font-size: .86rem; }
   .planning-prompts { grid-template-columns: 1fr; gap: 1.25rem; }
   .region { font-size: .75rem; }
 }
+
+.project-link, nav [aria-current="page"] { text-decoration: underline; text-underline-offset: .22em; }
+.project-list { padding-block: clamp(3rem, 6vw, 6rem); }
+.project-list h1 { font-size: clamp(3.5rem, 7vw, 6rem); margin: 0 0 2.5rem; }
+.project-list article { border-top: 1px solid #a9b9ac; padding-block: 2rem; }
+.project-list h2 { font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.06; margin: 0 0 1rem; max-width: 24ch; }
+.project-list article p { max-width: 65ch; font-size: 1.08rem; line-height: 1.6; }
+.project-list article p + p { margin-top: .85rem; }
+@media (max-width: 365px) {
+  .nav .brand img { width: 5.5rem; }
+  nav { gap: .6rem; }
+}
