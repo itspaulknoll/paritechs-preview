@@ -15,9 +15,10 @@ a:focus-visible { outline: 3px solid #c9802b; outline-offset: 5px; }
 header { background: #000; color: white; }
 .contact { background: var(--pine); color: white; }
 .nav, nav, footer { display: flex; align-items: center; justify-content: space-between; }
-.nav { padding-block: .7rem; }
+.nav { padding-block: .7rem; flex-wrap: wrap; gap: .55rem .8rem; }
 .brand img { display: block; width: 8.75rem; height: auto; }
 nav { gap: 2rem; font-size: .95rem; }
+nav a { white-space: nowrap; }
 nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
 .outline { border: 1px solid #78928a; border-radius: 3px; padding: .7rem 1.15rem; }
 .hero { color: white; background-color: var(--pine); background-image: linear-gradient(90deg,rgba(8,28,24,.96) 0%,rgba(9,28,24,.82) 32%,rgba(12,23,20,.19) 75%), url("assets/resort.jpg"); background-size: cover; background-position: center 58%; padding-block: clamp(4rem,7vw,7rem); }
@@ -45,10 +46,16 @@ h2 { font-size: clamp(3rem,5.1vw,5.4rem); margin-block: 1.3rem; }
 .service:last-child { border-bottom: 1px solid #a9b9ac; }
 .service p + p { margin-top: .35rem; color: #435851; }
 .case-study { background: #e6eee2; padding-block: clamp(3rem, 5vw, 5rem); }
+.case-study-plain { background: transparent; }
 .case-study h2 { max-width: 22ch; }
 .case-study p:not(.eyebrow) { max-width: 65ch; margin-top: 1rem; font-size: 1.08rem; line-height: 1.6; }
+.company-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; margin: 2rem 0 0; }
+.company-facts > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: .5rem; border-top: 1px solid #a9b9ac; padding-top: 1rem; }
+.company-facts dt { line-height: 1.5; }
+.company-facts dd { margin: 0; font: 400 clamp(2.5rem, 4.5vw, 4.5rem)/1.05 Georgia, "Times New Roman", serif; letter-spacing: -.05em; }
 .contact-inner { padding-block: clamp(3rem,5vw,5rem); }
 .contact h2 { margin: 0; max-width: 20ch; }
+.contact h2 + .button { margin-top: 1.65rem; }
 .planning-prompts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin: 2.25rem 0; }
 .planning-prompts div { border-top: 1px solid #728880; padding-top: 1rem; }
 .planning-prompts dt { font-size: 1.2rem; font-weight: 700; }
@@ -62,18 +69,17 @@ footer { gap: 1rem; padding-block: 1.5rem; font-size: .86rem; }
   .outline { padding: .55rem .7rem; }
   .hero { background-position: 63% center; background-image: linear-gradient(90deg,rgba(8,28,24,.92),rgba(8,28,24,.64)), url("assets/resort.jpg"); }
   .guide { grid-template-columns: 1fr; gap: 2rem; }
-  .planning-prompts { grid-template-columns: 1fr; gap: 1.25rem; }
+  .planning-prompts, .company-facts { grid-template-columns: 1fr; gap: 1.25rem; }
+  .company-facts > div { display: grid; grid-template-columns: minmax(7.5rem, .7fr) 1fr; align-items: center; gap: 1rem; }
+  .company-facts dt { grid-column: 2; }
+  .company-facts dd { grid-area: 1 / 1; font-size: clamp(1.9rem, 6vw, 2.75rem); }
   .region { font-size: .75rem; }
 }
 
 .project-link, nav [aria-current="page"] { text-decoration: underline; text-underline-offset: .22em; }
-.project-list { padding-block: clamp(3rem, 6vw, 6rem); }
-.project-list h1 { font-size: clamp(3.5rem, 7vw, 6rem); margin: 0 0 2.5rem; }
-.project-list article { border-top: 1px solid #a9b9ac; padding-block: 2rem; }
-.project-list h2 { font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.06; margin: 0 0 1rem; max-width: 24ch; }
-.project-list article p { max-width: 65ch; font-size: 1.08rem; line-height: 1.6; }
-.project-list article p + p { margin-top: .85rem; }
-@media (max-width: 365px) {
+@media (max-width: 480px) {
+  .nav { width: 94%; column-gap: .5rem; justify-content: center; }
   .nav .brand img { width: 5.5rem; }
-  nav { gap: .6rem; }
+  .nav nav { flex: 1 0 auto; gap: .45rem; }
+  .outline { padding-inline: .5rem; }
 }
