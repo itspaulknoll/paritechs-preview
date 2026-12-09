@@ -14,7 +14,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #c9802b; outline-off
 .skip:focus { top: 1rem; }
 header { background: #000; color: white; }
 .contact { background: var(--pine); color: white; }
-.nav, nav, .contact-inner, footer { display: flex; align-items: center; justify-content: space-between; }
+.nav, nav, footer { display: flex; align-items: center; justify-content: space-between; }
 .nav { padding-block: .7rem; }
 .brand img { display: block; width: 8.75rem; height: auto; }
 nav { gap: 2rem; font-size: .95rem; }
@@ -48,8 +48,12 @@ summary:hover { color: #3f6959; }
 .answer { padding: 0 2rem 1.4rem 0; }
 .answer h3 { font-size: 1rem; margin-bottom: .4rem; }
 .answer p { color: #435851; }
-.contact-inner { gap: 2rem; padding-block: clamp(3rem,5vw,5rem); }
-.contact h2 { margin-bottom: 0; }
+.contact-inner { padding-block: clamp(3rem,5vw,5rem); }
+.contact h2 { margin: 0; max-width: 20ch; }
+.planning-prompts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin: 2.25rem 0; }
+.planning-prompts div { border-top: 1px solid #728880; padding-top: 1rem; }
+.planning-prompts dt { font-size: 1.2rem; font-weight: 700; }
+.planning-prompts dd { margin: .6rem 0 0; line-height: 1.6; color: #dfebe4; }
 footer { gap: 1rem; padding-block: 1.5rem; font-size: .86rem; }
 @media (max-width: 700px) {
   h1 { font-size: clamp(3rem, 15vw, 5.5rem); }
@@ -59,6 +63,6 @@ footer { gap: 1rem; padding-block: 1.5rem; font-size: .86rem; }
   .outline { padding: .55rem .7rem; }
   .hero { background-position: 63% center; background-image: linear-gradient(90deg,rgba(8,28,24,.92),rgba(8,28,24,.64)), url("assets/resort.jpg"); }
   .guide { grid-template-columns: 1fr; gap: 2rem; }
-  .contact-inner { align-items: start; flex-direction: column; }
+  .planning-prompts { grid-template-columns: 1fr; gap: 1.25rem; }
   .region { font-size: .75rem; }
 }
